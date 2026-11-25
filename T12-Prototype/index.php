@@ -4,6 +4,7 @@ $projets = [
         'titre' => 'LifeFlow',
         'defene' => 'Une application web pour organiser les Taches les rendez-vous et les activités du quotidien',
         'image' => 'image_projet.png',
+        'etat' => 'encore',
         'objectif' => 'Organisation',
         'type' => 'Web app'
     ],
@@ -12,6 +13,7 @@ $projets = [
         'titre' => 'SPARK',
         'defene' => 'Application web pour organiser les Taches et suivre les sessions de concentration,afin de mieux gérer les Taches importantes.',
         'image' => 'spark.png',
+        'etat' => 'termine',
         'objectif' => 'Organisation',
         'type' => 'Web app'
     ]

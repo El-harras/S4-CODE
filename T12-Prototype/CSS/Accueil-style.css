@@ -148,6 +148,19 @@ main {
     color: orange;
 }
 
+.etat{
+    display: flex;
+    justify-content:space-between;
+}
+
+.termine{
+    color:green;
+}
+
+.encore{
+    color:orange;
+}
+
 /*footer*/
 
 footer {

@@ -68,7 +68,7 @@
         </div>
 
         <!-- Projet -->
-        <div class="Projet">
+        <div class="projets">
             <div class="title">
                 <img src="images/image_stare.png" alt="Stare" class="imgs">
                 <h3>Projet à la une</h3>
@@ -78,7 +78,12 @@
                     <div class="projet">
                         <img src="images/<?= htmlspecialchars($projet['image']) ?>" alt="image de projet">
                         <div class="petit_definition">
-                            <h2><?= htmlspecialchars($projet['titre']) ?></h2>
+                            <div class="etat">
+                                <h2><?= htmlspecialchars($projet['titre']) ?></h2>
+                                <p class="<?php if ($projet['etat'] == "encore"): ?> encore <?php else: ?> termine <?php endif; ?>">
+                                    <?= htmlspecialchars($projet['etat']) ?>
+                                </p>
+                            </div>
                             <p class="defene"><?= htmlspecialchars(mb_substr($projet['defene'], 0, 200)) ?></p>
                             <div class="type_projet">
                                 <p><?= htmlspecialchars($projet['objectif']) ?></p>
