@@ -44,76 +44,43 @@
             </div>
         </div>
 
-        <div class="example">
-            <div class="example">
-                <div class="colonne">
-                    <div class="carte">
-                        <p class="petit">Reste à dépenser</p>
-                        <p class="gros">3 420,50 <span>MAD</span></p>
-                        <div class="barre">
-                            <div class="vert" style="width: 57%;"></div>
-                        </div>
-                        <p class="petit">57 % du budget utilisé</p>
-                    </div>
-                    <div class="carte">
-                        <p class="etiquette taches">Tâches</p>
-                        <p class="titre">3 sur 5 accomplies</p>
-                        <div class="barre">
-                            <div class="teal" style="width: 60%;"></div>
-                        </div>
-                    </div>
-                </div>
 
-                <div class="colonne decale">
-                    <div class="carte">
-                        <p class="etiquette sante">Santé</p>
-                        <p class="gros">13:00</p>
-                        <p class="petit">Metformine · 500 mg</p>
+        <div class="example">
+            <div class="colonne">
+                <div class="carte">
+                    <p class="petit">Reste à dépenser</p>
+                    <p class="gros">3 420,50 <span>MAD</span></p>
+                    <div class="barre">
+                        <div class="vert" style="width: 57%;"></div>
                     </div>
-                    <div class="carte">
-                        <p class="etiquette vehicule">Véhicule</p>
-                        <p class="titre">Vidange dans 280 km</p>
-                        <div class="barre">
-                            <div class="orange" style="width: 92%;"></div>
-                        </div>
+                    <p class="petit">57 % du budget utilisé</p>
+                </div>
+                <div class="carte">
+                    <p class="etiquette taches">Tâches</p>
+                    <p class="titre">3 sur 5 accomplies</p>
+                    <div class="barre">
+                        <div class="teal" style="width: 60%;"></div>
                     </div>
                 </div>
             </div>
-            <div class="example">
-                <div class="colonne">
-                    <div class="carte">
-                        <p class="petit">Reste à dépenser</p>
-                        <p class="gros">3 420,50 <span>MAD</span></p>
-                        <div class="barre">
-                            <div class="vert" style="width: 57%;"></div>
-                        </div>
-                        <p class="petit">57 % du budget utilisé</p>
-                    </div>
-                    <div class="carte">
-                        <p class="etiquette taches">Tâches</p>
-                        <p class="titre">3 sur 5 accomplies</p>
-                        <div class="barre">
-                            <div class="teal" style="width: 60%;"></div>
-                        </div>
-                    </div>
-                </div>
 
-                <div class="colonne decale">
-                    <div class="carte">
-                        <p class="etiquette sante">Santé</p>
-                        <p class="gros">13:00</p>
-                        <p class="petit">Metformine · 500 mg</p>
-                    </div>
-                    <div class="carte">
-                        <p class="etiquette vehicule">Véhicule</p>
-                        <p class="titre">Vidange dans 280 km</p>
-                        <div class="barre">
-                            <div class="orange" style="width: 92%;"></div>
-                        </div>
+            <div class="colonne decale">
+                <div class="carte">
+                    <p class="etiquette sante">Santé</p>
+                    <p class="gros">13:00</p>
+                    <p class="petit">Metformine · 500 mg</p>
+                </div>
+                <div class="carte">
+                    <p class="etiquette vehicule">Véhicule</p>
+                    <p class="titre">Vidange dans 280 km</p>
+                    <div class="barre">
+                        <div class="orange" style="width: 92%;"></div>
                     </div>
                 </div>
             </div>
         </div>
+
+
 
     </section>
 
