@@ -23,7 +23,7 @@ $options = [
 
     [
         'choise' => 'Sante',
-        'icon' => 'fitness-outlinee',
+        'icon' => 'fitnes-outlinee',
         'type' => 'Sante' ,
         'travail' => 'Médicaments et rappels, maladies suivies, médecins et hôpitaux à portée de main.'
     ],
